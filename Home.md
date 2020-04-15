@@ -1,5 +1,5 @@
 Welcome to the snulion8th wiki!
-# 첫번째 세미나 내용정리
+# 첫번째 세미나 내용정리;
 
 ##웹의 기초
 
