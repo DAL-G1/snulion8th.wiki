@@ -38,7 +38,6 @@ Welcome to the snulion8th wiki!
 ### 리눅스 명령어
 
 * cd -> 디렉터리 이동
-
     cd snulionSeminar
 
 
