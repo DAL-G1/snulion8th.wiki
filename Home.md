@@ -39,7 +39,48 @@ Welcome to the snulion8th wiki!
 
 * cd -> 디렉터리 이동
 
+* mkdir -> 디렉터리 만들기
 
-    cd snulionSeminar
+* ls -> 현재 디렉터리의 파일,디렉터리 목록
 
+* rm -r -> 디렉터리 지우기
 
+* vim (파일명) -> 파일 편집기로 파일열기(만약 없다면 만들고 연다) 이후 :wq치면 write 후 quite
+
+* cat (파일명) -> 파일 내 텍스트 간단히 확인 가능
+
+### 깃의 버전관리
+
+1. working tree ->우리 눈에 보이는 작업 디렉터리
+
+2. stage -> 버전으로 만들고 싶은 파일이 대기하는 곳
+
+3. repository -> 대기 중인 파일들을 버전으로 만들어 저장.
+
+#### 파일 스테이징하기
+
+1. git status
+
+2. git add (파일명)
+
+3. git commit -m "(변경사항메세지)"
+
+4. git log -> (파일의 수정사항 볼 수 있음)
+
+* git commit -am (파일명) -> add와 commit-m을 동시에 수행하는 코드
+
+* git reset HEAD^ ->마지막에 한 커밋 취소
+
+* git restore (파일명) -> 작업 트리에서의 수정내역도 지움
+
+### 브랜치
+
+* 브랜치는 새로운 기능을 만드는 등, 새로운 시도를 할 때 잘 동작하던 버전은 그대로 둔 채 새로운 기능을 추가할 떄 용이
+
+* git branch (branch이름) -> branch 만들기
+
+* git checkout (branch이름) -> 다른 branch로 넘어감
+
+* git log --oneline --branches --graph ->branch에 따른 버전 상태 확인가능
+
+* git merge (A branch) -> 현재 위치한 branch와 A branch를 병합. 병합할때는 충돌이 일어남으로 vim을 이용해 충돌을 직접 수정해 주어야 함.
